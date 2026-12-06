@@ -2,7 +2,7 @@
   <img src="assets/fcu_profile_header.svg" width="100%" alt="Nam Anh (Thomas) Tran | Software Engineer | Applied AI · Robotics · GIS" />
 </p>
 
-<p align="center"><img src="assets/project-navigation/card-v2.svg" width="100%" alt="Selected work: Projects" /><br /><a href="#chasmata"><img src="assets/project-navigation/chasmata-v2.svg" width="19.9%" alt="Chasmata" /></a><a href="#evat"><img src="assets/project-navigation/evat-v2.svg" width="19.9%" alt="EVAT" /></a><a href="#aurora"><img src="assets/project-navigation/aurora-v2.svg" width="19.9%" alt="AURORA" /></a><a href="#housing"><img src="assets/project-navigation/housing-v2.svg" width="19.9%" alt="Housing ML" /></a><a href="#guide-my-eyes"><img src="assets/project-navigation/guide-v2.svg" width="19.9%" alt="Guide My Eyes" /></a></p>
+<p align="center"><a href="#chasmata"><img src="assets/project-navigation/chasmata-v3.svg" width="19.9%" alt="Chasmata" /></a><a href="#evat"><img src="assets/project-navigation/evat-v3.svg" width="19.9%" alt="EVAT" /></a><a href="#aurora"><img src="assets/project-navigation/aurora-v3.svg" width="19.9%" alt="AURORA" /></a><a href="#housing"><img src="assets/project-navigation/housing-v3.svg" width="19.9%" alt="Housing ML" /></a><a href="#guide-my-eyes"><img src="assets/project-navigation/guide-v3.svg" width="19.9%" alt="Guide My Eyes" /></a></p>
 
 <p align="center"><a href="https://www.linkedin.com/in/thomas-tran-anh">LinkedIn &rarr;</a></p>
 
