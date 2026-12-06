@@ -2,14 +2,23 @@
   <img src="assets/fcu_profile_header.svg" width="100%" alt="Nam Anh (Thomas) Tran | Software Engineer | Applied AI · Robotics · GIS" />
 </p>
 
-<p align="center">
-  <a href="#chasmata">[ CHASMATA ]</a>
-  · <a href="#evat">[ EVAT ]</a>
-  · <a href="#aurora">[ AURORA ]</a>
-  · <a href="#housing">[ HOUSING ML ]</a>
-  · <a href="#guide-my-eyes">[ GUIDE MY EYES ]</a>
-  · <a href="https://www.linkedin.com/in/thomas-tran-anh">[ LINKEDIN ]</a>
-</p>
+<table width="100%">
+<tr><td>
+
+<strong>SELECTED WORK</strong>
+
+<h3>Projects</h3>
+
+<a href="#chasmata"><img src="assets/project-navigation/chasmata.svg" alt="Chasmata" /></a>
+<a href="#evat"><img src="assets/project-navigation/evat.svg" alt="EVAT" /></a>
+<a href="#aurora"><img src="assets/project-navigation/aurora.svg" alt="AURORA" /></a>
+<a href="#housing"><img src="assets/project-navigation/housing.svg" alt="Housing ML" /></a>
+<a href="#guide-my-eyes"><img src="assets/project-navigation/guide.svg" alt="Guide My Eyes" /></a>
+
+<a href="https://www.linkedin.com/in/thomas-tran-anh">LinkedIn ?</a>
+
+</td></tr>
+</table>
 
 ---
 
