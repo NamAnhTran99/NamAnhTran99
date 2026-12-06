@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="225" viewBox="0 0 1200 225" role="img" aria-labelledby="title desc">
-  <title id="title">Nam Anh (Thomas) Tran ? Software Engineer</title>
+  <title id="title">Nam Anh (Thomas) Tran - Software Engineer</title>
   <desc id="desc">Applied AI, robotics and GIS.</desc>
   <style>
     .scan { animation: scan 5s linear infinite; }
@@ -20,5 +20,5 @@
   <rect x=".5" y=".5" width="1199" height="224" rx="18" fill="none" stroke="#70d9ba" stroke-opacity=".35"/>
   <text x="56" y="67" font-family="Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#70d9ba">SOFTWARE ENGINEER</text>
   <text x="54" y="142" font-family="Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Nam Anh (Thomas) Tran</text>
-  <text x="58" y="184" font-family="Arial, sans-serif" font-size="24" fill="#c9d1d9">Software Engineer <tspan fill="#70d9ba">?</tspan> Applied AI <tspan fill="#70d9ba">?</tspan> Robotics <tspan fill="#70d9ba">?</tspan> GIS</text>
+  <text x="58" y="184" font-family="Arial, sans-serif" font-size="24" fill="#c9d1d9">Software Engineer <tspan fill="#70d9ba">&#183;</tspan> Applied AI <tspan fill="#70d9ba">&#183;</tspan> Robotics <tspan fill="#70d9ba">&#183;</tspan> GIS</text>
 </svg>
