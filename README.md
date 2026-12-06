@@ -31,26 +31,18 @@ Chasmata is the software system for Deakin Competitive Robotics Club’s 2027 Au
   <li><strong>Rover:</strong> ROS 2 software for control, telemetry, system state, and communication with the BaseStation</li>
 </ul>
 
+<p align="center"><strong>Arm Ops mission control</strong></p>
+
+<p align="center">
+  <img src="assets/chasmata/2026-12-0622-33-02-ezgif.com-video-to-gif-converter.gif" width="100%" alt="Chasmata arm operations dashboard demonstration" />
+</p>
+
+<br />
+
 <p align="center"><strong>Driver mission control</strong></p>
 
 <p align="center">
   <img src="assets/chasmata/pilot.png" width="100%" alt="Chasmata Driver dashboard with camera views and rover controls" />
-</p>
-
-<br />
-
-<p align="center"><strong>Arm Ops mission control</strong></p>
-
-<p align="center">
-  <img src="assets/chasmata/arm_ops.png" width="100%" alt="Chasmata arm operations dashboard" />
-</p>
-
-<br />
-
-<p align="center"><strong>ECAM alerts and procedures</strong></p>
-
-<p align="center">
-  <img src="assets/chasmata/ecam.png" width="600" alt="Chasmata ECAM mission-control display" />
 </p>
 
 <p>
