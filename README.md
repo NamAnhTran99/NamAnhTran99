@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/fcu_profile_header.svg" width="100%" alt="Nam Anh Tran | Full-stack Software Engineer | Applied AI · Robotics · GIS" />
-</p>
-
-<p align="center">
-  Full-stack software engineer working across applied AI, robotics, GIS, and web platforms.
+  <img src="assets/fcu_profile_header.svg" width="100%" alt="Nam Anh (Thomas) Tran | Software Engineer | Applied AI · Robotics · GIS" />
 </p>
 
 <p align="center">
